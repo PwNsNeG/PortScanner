@@ -1,0 +1,4 @@
+Fast TCP port scanner with simple CLI interface
+
+python port_scanner.py --host 192.168.1.10 --ports 1-1024
+python port_scanner.py --subnet 10.0.0.0/24 --top-ports 100
